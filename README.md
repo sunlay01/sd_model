@@ -1,6 +1,15 @@
 # Stable Diffusion web UI
 A web interface for Stable Diffusion, implemented using Gradio library.
 
+## Local startup note
+
+Use the following commands on this machine before launching:
+
+```bash
+export COMMANDLINE_ARGS="--skip-torch-cuda-test --upcast-sampling --use-cpu all --precision full --no-half"
+python launch.py
+```
+
 ![](screenshot.png)
 
 ## Features
